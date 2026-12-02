@@ -1,13 +1,14 @@
 # Last.fm Comparator
 
+> [!WARNING]
+> **Project Discontinued:** Due to changes in Last.fm's API policy requiring a paid tier, the live website has been taken down and this project no longer works out of the box.
+
 Discover your "unusual favourites" for any artist by comparing scrobble histories.
 
 ## Features
 
 - **Community Comparison** – Compare your personal play counts against the community's unique listener rankings to find tracks you love more (or less) than average.
 - **User-to-User Comparison** – Compare your scrobble history directly with another Last.fm user to see where your tastes differ.
-
-**Live site:** [scrobblegap.com](https://scrobblegap.com/)
 
 ### Community Comparison
 ![Community comparison](screenshots/user_to_community_comp.png)
@@ -33,7 +34,7 @@ Discover your "unusual favourites" for any artist by comparing scrobble historie
 
 3. **Open** `http://localhost:3000`
 
-A bundled API key is included for convenience. Optionally, you can supply your own by copying `.env.example` to `.env` and filling in a key from [last.fm/api](https://www.last.fm/api/account/create).
+Because of Last.fm's API policy changes, the bundled API key will no longer work without a paid Last.fm API plan. If you have your own qualifying API key, you can supply it by copying `.env.example` to `.env` and adding your key from [last.fm/api](https://www.last.fm/api/account/create).
 
 ## Caching Scrobbles (Optional)
 
